@@ -25,6 +25,7 @@ cask "wizmac-explorer" do
   app "wizmac-explorer.app"
 
   zap trash: [
+    "~/Library/Application Support/wizmac-explorer",
     "~/Library/Logs/wizmac-explorer",
     "~/Library/Logs/wizmac-explorer-update.log",
     "~/Library/Preferences/com.wizmac.wizmac-explorer.plist",
