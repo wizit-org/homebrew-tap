@@ -3,8 +3,8 @@
 # there as Casks/wizmac-explorer.rb. This one is the source, and
 # tests/test_cask.py reads it against the app's own names.
 cask "wizmac-explorer" do
-  version "1.19.0"
-  sha256 "35cb009418b4980de0b2e56dfe3f897998b2399facda211944cde56fbbfd2eca"
+  version "1.20.0"
+  sha256 "f4c2ea9d768512d356134097f7862de840cf82879446a3f413273dd68af153f1"
 
   url "https://github.com/wizit-org/wizmac-explorer-releases/releases/download/wizmac-explorer-#{version}/wizmac-explorer.dmg"
   name "WizMac Explorer"
